@@ -33,8 +33,9 @@ nav{display:flex;gap:28px;margin-left:auto}
 nav a{color:#b3b3b3;font-size:15px}
 nav a:hover{color:#fff}
 .langs{display:flex}
-.langs button{background:none;border:0;color:#6e6e6e;min-width:34px;height:44px;cursor:pointer;font-size:13px;font-weight:500}
-.langs button[aria-pressed=true]{color:#fff}
+.langs a{display:inline-flex;align-items:center;justify-content:center;color:#6e6e6e;min-width:34px;height:44px;font-size:13px;font-weight:500;text-decoration:none}
+.langs a:hover{color:#fff}
+.langs a[aria-current=page]{color:#fff}
 .order{height:40px;padding:0 18px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s}
 .order.on{opacity:1;pointer-events:auto}
 @media(max-width:860px){nav{display:none}.langs{margin-left:auto}}
@@ -141,9 +142,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
       <a href="#contact" data-t="nCt">Контакты</a>
     </nav>
     <div class="langs" role="group" aria-label="Language">
-      <button data-l="ru" aria-pressed="true">RU</button>
-      <button data-l="uz" aria-pressed="false">UZ</button>
-      <button data-l="en" aria-pressed="false">EN</button>
+      <a data-l="ru" hreflang="ru" href="/*HREF_ru*/">RU</a>
+      <a data-l="uz" hreflang="uz" href="/*HREF_uz*/">UZ</a>
+      <a data-l="en" hreflang="en" href="/*HREF_en*/">EN</a>
     </div>
     <a class="btn order" id="order" href="#contact" data-t="order">Заказать работу</a>
   </div>
@@ -367,11 +368,10 @@ function applyLang(l){
   lang=T[l]?l:'ru';
   document.documentElement.lang=lang;
   $$('[data-t]').forEach(e=>{const v=T[lang][e.dataset.t];if(typeof v==='string')e.textContent=v});
-  $$('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  $$('.langs a').forEach(b=>b.dataset.l===lang?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   renderWorks();renderSvc();renderML();renderMark();setName(T[lang].name);$('#out').classList.remove('on');
 }
 
-$$('.langs button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.l!==lang)location.href=LANGURL[b.dataset.l]}));
 $$('.filt button').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;$$('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderWorks()}));
 const M={what:0,like:0,ch:0,id:''};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);

@@ -68,6 +68,8 @@ def build():
         html = (src.replace('<html lang="ru">', f'<html lang="{code}">', 1)
                    .replace("<!--SEO-->", seo, 1)
                    .replace("/*LANGURL*/{}", langurl, 1))
+        for c, o in LANGS.items():
+            html = html.replace(f"/*HREF_{c}*/", rel(L["dir"], o["dir"]), 1)
         out = ROOT / L["dir"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
