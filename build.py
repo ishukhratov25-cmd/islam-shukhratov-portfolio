@@ -7,7 +7,7 @@ Edit SITE below when the site moves to its own domain (also add a CNAME file).
 import json
 from pathlib import Path
 
-SITE = "https://ishukhratov25-cmd.github.io/islam-shukhratov-portfolio/"
+SITE = "https://shukhratov.uz/"
 
 ROOT = Path(__file__).parent
 LANGS = {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ishukhratov25-cmd.github.io/islam-shukhratov-portfolio/sitemap.xml
+Sitemap: https://shukhratov.uz/sitemap.xml
