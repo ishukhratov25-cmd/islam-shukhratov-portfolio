@@ -30,6 +30,15 @@ img{display:block;width:100%;height:auto}
 .txt p{max-width:36em}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);max-width:1160px;margin:0 auto;padding:clamp(56px,7vw,112px) max(4vw,20px)}
 @media(max-width:760px){.duo{grid-template-columns:1fr}.txt{text-align:left}}
+.stop{padding:0 var(--g)}
+.stop+.stop{margin-top:clamp(44px,5vw,84px)}
+.sp{display:flex;gap:var(--g)}
+.sp img{border-radius:4px;flex:1.3333 1 0;width:0}
+.sp img+img{flex-grow:.8042}
+.stop h2{font:400 clamp(26px,2.5vw,36px)/1.1 "Alegreya",Georgia,serif;margin:22px max(1vw,10px) 6px}
+.stop p{font-size:clamp(16px,1.2vw,18px);line-height:1.5;margin:0 max(1vw,10px);max-width:44em;text-wrap:pretty}
+.stop b{font-weight:500}
+@media(max-width:640px){.sp{flex-direction:column}.sp img,.sp img+img{width:100%;flex:none}}
 .cred{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:clamp(56px,7vw,110px) max(2.4vw,20px) 44px;font-size:15px}
 .cred dt{color:var(--mute);font-size:14px}.cred dd{margin:2px 0 0;font-weight:500}
 .cred div:last-child{justify-self:end}
@@ -39,8 +48,9 @@ img{display:block;width:100%;height:auto}
 .more h2{font:400 clamp(30px,3.2vw,44px)/1.1 "Alegreya",Georgia,serif;margin:0;padding:0 max(1.6vw,10px)}
 .mh{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:24px}
 .mh a{padding:10px max(1.6vw,10px);font-weight:500}.mh a:hover{color:var(--ink)}
-.tile{position:relative;display:block;overflow:hidden;border-radius:4px;color:#fff;max-width:calc(50% - var(--g)/2)}
-@media(max-width:760px){.tile{max-width:none}}
+.tile{position:relative;display:block;overflow:hidden;border-radius:4px;color:#fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}
+@media(max-width:760px){.tiles{grid-template-columns:1fr}}
 .tile::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72))}
 .tile b{position:absolute;z-index:1;left:clamp(14px,1.4vw,22px);right:16px;bottom:clamp(12px,1.2vw,18px);font-size:clamp(18px,1.6vw,24px);line-height:1.25;font-weight:600}
 .go{position:fixed;z-index:9;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:999px;background:var(--blue);color:#fff;font-weight:600}

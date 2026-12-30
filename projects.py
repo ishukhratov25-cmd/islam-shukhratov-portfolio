@@ -9,6 +9,24 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 # width and height of every picture (file name without -2000.webp)
 SIZES = {
+    'iman/01-all-seven': (2000, 1125),
+    'iman/02-colours': (2000, 1126),
+    'iman/03-lapis-night': (2000, 1500),
+    'iman/03-lapis-night-scene': (1520, 1890),
+    'iman/04-sacred-offering': (2000, 1500),
+    'iman/04-sacred-offering-scene': (1520, 1890),
+    'iman/05-wind-and-stone': (2000, 1500),
+    'iman/05-wind-and-stone-scene': (1520, 1890),
+    'iman/06-scarlet-garden': (2000, 1500),
+    'iman/06-scarlet-garden-scene': (1520, 1890),
+    'iman/07-ancient-sage': (2000, 1500),
+    'iman/07-ancient-sage-scene': (1520, 1890),
+    'iman/08-ivory-pavilion': (2000, 1500),
+    'iman/08-ivory-pavilion-scene': (1520, 1890),
+    'iman/09-dusk-garden': (2000, 1500),
+    'iman/09-dusk-garden-scene': (1520, 1890),
+    'iman/10-formats': (2000, 1209),
+    'iman/thumbnail': (1616, 1264),
     'badges/01-cover': (2000, 1125),
     'badges/02-artwork': (2000, 1114),
     'badges/03-staff-front-back': (1752, 2336),
@@ -116,6 +134,134 @@ P={
               en='The institute’s crimson emblem takes the left half, the contacts take the right. A thin rule sets the name apart, and website, email, phone and address are labelled and aligned to one vertical. The right line is easy to find without reading everything.')),
  ('pair',('04-walnut-and-glass',dict(ru='Визитки на ореховых рейках рядом с рифлёным стеклом',uz='Yongʻoq yogʻochi va qirrali shisha yonidagi tashrif qogʻozlari',en='Cards on walnut slats beside ribbed glass')),
          ('06-floating-four',dict(ru='Четыре стороны двух визиток на тёмном фоне',uz='Toʻq fonda ikki tashrif qogʻozining toʻrt tomoni',en='Four sides of the two cards on a dark background'))),
+ ]),
+'iman-chocolate':dict(dir='iman',tag='IMAN',
+ cl=dict(ru='конкурсный проект для IMAN',
+    uz='IMAN tanlovi uchun loyiha',
+    en='competition project for IMAN'),
+ t=dict(ru='Упаковка шоколада IMAN',
+    uz='IMAN shokoladi qadogʻi',
+    en='IMAN chocolate packaging'),
+ d=dict(ru='Uzbekistan by Design: конкурсный проект упаковки шоколада IMAN. Семь вкусов как семь остановок одного пути.',
+    uz='Uzbekistan by Design: IMAN shokoladi qadogʻi uchun tanlov loyihasi. Yetti taʼm bir yoʻlning yetti bekati sifatida.',
+    en='Uzbekistan by Design: a competition project for IMAN chocolate packaging. Seven flavours as seven stops of one journey.'),
+ body=[
+ ('full','01-all-seven',dict(ru='Семь упаковок шоколада IMAN на каменных ступенях у арки',
+    uz='Ark yonidagi tosh zinalarda IMAN shokoladining yetti qutisi',
+    en='Seven IMAN chocolate packs on stone steps by an arch')),
+ ('duo',(dict(ru='Задача',
+    uz='Vazifa',
+    en='The task'),
+   dict(ru='Создать упаковку национальной коллекции UZBEKISTAN 2027 для открытого конкурса IMAN: соединить наследие Узбекистана с современной премиальной эстетикой и провести одну идею через форматы 80 и 30 г.',
+    uz='IMAN ochiq tanlovi uchun UZBEKISTAN 2027 milliy kolleksiyasi qadogʻini yaratish: Oʻzbekiston merosini zamonaviy premium estetika bilan birlashtirish va bitta gʻoyani 80 va 30 g oʻlchamlarida saqlash.',
+    en='Create packaging for the national UZBEKISTAN 2027 collection for IMAN’s open competition: join the country’s heritage with modern premium aesthetics and carry one idea across the 80 g and 30 g formats.')),
+  (dict(ru='Решение',
+    uz='Yechim',
+    en='The solution'),
+   dict(ru='В Узбекистане гостя встречают сладким. Семь вкусов стали семью остановками одного пути, где шоколад работает как приветствие. У каждого вкуса своё место, своя сцена и свой цвет.',
+    uz='Oʻzbekistonda mehmonni shirinlik bilan kutib olishadi. Yetti taʼm bir yoʻlning yetti bekatiga aylandi, shokolad esa salomlashuv vazifasini bajaradi. Har bir taʼmning oʻz joyi, manzarasi va rangi bor.',
+    en='In Uzbekistan a guest is met with something sweet. Seven flavours became seven stops of one journey, with chocolate as the welcome. Each flavour has its own place, scene and colour.'))),
+ ('text',dict(ru='Цвет',
+    uz='Rang',
+    en='Colour'),
+   dict(ru='Каждому вкусу отведён один глубокий цвет, взятый у места и самого шоколада. Вкус можно узнать на полке раньше, чем прочитано название. Шесть пачек объединяет золотая фольга, а самую светлую выделяет синяя.',
+    uz='Har bir taʼmga joydan va shokoladning oʻzidan olingan bitta toʻq rang berilgan. Taʼmni nomini oʻqimasdan oldin ham javonda tanish mumkin. Olti qutini oltin folga birlashtiradi, eng och rangli quti esa koʻk folga bilan ajralib turadi.',
+    en='Each flavour owns one deep colour, taken from its place and from the chocolate itself. It can be recognised on the shelf before the name is read. Gold foil unites six packs, and blue foil sets the lightest one apart.')),
+ ('full','02-colours',dict(ru='Семь цветов и семь сцен коллекции',
+    uz='Kolleksiyaning yetti rangi va yetti manzarasi',
+    en='Seven colours and seven scenes of the collection')),
+ ('text',dict(ru='Иллюстрация',
+    uz='Illyustratsiya',
+    en='Illustration'),
+   dict(ru='Сцены решены в духе миниатюр Камолиддина Бехзода: плоские минеральные цвета, тонкая линия, эпизоды повседневной жизни. Наследие живёт в рисунке, а логотип в рамке, название и свободное поле вокруг них остаются современными.',
+    uz='Manzaralar Kamoliddin Behzod miniatyuralari ruhida ishlangan: tekis mineral ranglar, nozik chiziq, kundalik hayot lavhalari. Meros rasmda yashaydi, ramkadagi logotip, nom va ular atrofidagi boʻsh maydon esa zamonaviy.',
+    en='The scenes follow the spirit of Kamoliddin Behzod’s miniatures: flat mineral colours, a fine line, episodes of daily life. The heritage lives in the drawing, while the framed logo, the name and the open space around them stay modern.')),
+ ('stop','Lapis Night',dict(ru='Самарканд, площадь Регистан',
+    uz='Samarqand, Registon maydoni',
+    en='Samarkand, Registan Square'),
+   dict(ru='Тёмный шоколад, 70% какао. Ночной синий фон собирает три медресе в один силуэт.',
+    uz='Qora shokolad, 70% kakao. Tungi koʻk fon uchta madrasani yagona siluetga birlashtiradi.',
+    en='Dark chocolate, 70% cacao. A night-blue ground gathers three madrasas into one silhouette.'),
+  ('03-lapis-night',dict(ru='Lapis Night: упаковки 80 и 30 г',
+    uz='Lapis Night: 80 va 30 g qutilar',
+    en='Lapis Night: 80 g and 30 g packs')),('03-lapis-night-scene',dict(ru='Lapis Night: Самарканд, площадь Регистан',
+    uz='Lapis Night: Samarqand, Registon maydoni',
+    en='Lapis Night: Samarkand, Registan Square'))),
+ ('stop','Sacred Offering',dict(ru='Бухара, Чор-Минор',
+    uz='Buxoro, Chor-Minor',
+    en='Bukhara, Chor-Minor'),
+   dict(ru='Фрукты и орехи, 58% какао. Лавка сухофруктов у четырёх башен сразу называет начинку.',
+    uz='Meva va yongʻoq, 58% kakao. Toʻrt minora oldidagi quruq meva doʻkoni taʼmni darrov bildiradi.',
+    en='Fruits and nuts, 58% cacao. A dried-fruit stall by the four towers names the filling at once.'),
+  ('04-sacred-offering',dict(ru='Sacred Offering: упаковки 80 и 30 г',
+    uz='Sacred Offering: 80 va 30 g qutilar',
+    en='Sacred Offering: 80 g and 30 g packs')),('04-sacred-offering-scene',dict(ru='Sacred Offering: Бухара, Чор-Минор',
+    uz='Sacred Offering: Buxoro, Chor-Minor',
+    en='Sacred Offering: Bukhara, Chor-Minor'))),
+ ('stop','Wind & Stone',dict(ru='Хива, Ичан-Кала',
+    uz='Xiva, Ichan-Qalʼa',
+    en='Khiva, Ichan-Qala'),
+   dict(ru='Шоколад с солью, 70% какао. Соляной караван идёт вдоль стен города, сумерки задают фиолетовый.',
+    uz='Tuzli shokolad, 70% kakao. Tuz karvoni shahar devorlari boʻylab boradi, shom binafsha rangni beradi.',
+    en='Salt chocolate, 70% cacao. A salt caravan passes the city walls, and dusk sets the violet.'),
+  ('05-wind-and-stone',dict(ru='Wind & Stone: упаковки 80 и 30 г',
+    uz='Wind & Stone: 80 va 30 g qutilar',
+    en='Wind & Stone: 80 g and 30 g packs')),('05-wind-and-stone-scene',dict(ru='Wind & Stone: Хива, Ичан-Кала',
+    uz='Wind & Stone: Xiva, Ichan-Qalʼa',
+    en='Wind & Stone: Khiva, Ichan-Qala'))),
+ ('stop','Scarlet Garden',dict(ru='Коканд, ханский дворец',
+    uz='Qoʻqon, xon saroyi',
+    en='Kokand, the khan’s palace'),
+   dict(ru='Original, гибискус. Гранатовое дерево и цветы гибискуса передают вкус цветом.',
+    uz='Original, gibiskus. Anor daraxti va gibiskus gullari taʼmni rang orqali yetkazadi.',
+    en='Original, hibiscus. A pomegranate tree and hibiscus blossom express the flavour through colour.'),
+  ('06-scarlet-garden',dict(ru='Scarlet Garden: упаковки 80 и 30 г',
+    uz='Scarlet Garden: 80 va 30 g qutilar',
+    en='Scarlet Garden: 80 g and 30 g packs')),('06-scarlet-garden-scene',dict(ru='Scarlet Garden: Коканд, ханский дворец',
+    uz='Scarlet Garden: Qoʻqon, xon saroyi',
+    en='Scarlet Garden: Kokand, the khan’s palace'))),
+ ('stop','Ancient Sage',dict(ru='Шахрисабз, Ак-Сарай',
+    uz='Shahrisabz, Oqsaroy',
+    en='Shahrisabz, Ak-Saray'),
+   dict(ru='Тёмный шоколад, 58% какао. Мудрец с учеником у разрушенного портала, тёплый цвет какао.',
+    uz='Qora shokolad, 58% kakao. Vayron peshtoq yonida donishmand va shogird, iliq kakao rangi.',
+    en='Dark chocolate, 58% cacao. A sage and his student by the ruined portal, in a warm cacao brown.'),
+  ('07-ancient-sage',dict(ru='Ancient Sage: упаковки 80 и 30 г',
+    uz='Ancient Sage: 80 va 30 g qutilar',
+    en='Ancient Sage: 80 g and 30 g packs')),('07-ancient-sage-scene',dict(ru='Ancient Sage: Шахрисабз, Ак-Сарай',
+    uz='Ancient Sage: Shahrisabz, Oqsaroy',
+    en='Ancient Sage: Shahrisabz, Ak-Saray'))),
+ ('stop','Ivory Pavilion',dict(ru='Предгорья, весна',
+    uz='Togʻ etaklari, bahor',
+    en='The foothills, spring'),
+   dict(ru='Молочный шоколад, 35% какао. Самый мягкий вкус получил самую светлую пачку.',
+    uz='Sutli shokolad, 35% kakao. Eng mayin taʼmga eng och rangli quti berilgan.',
+    en='Milk chocolate, 35% cacao. The softest flavour gets the lightest pack.'),
+  ('08-ivory-pavilion',dict(ru='Ivory Pavilion: упаковки 80 и 30 г',
+    uz='Ivory Pavilion: 80 va 30 g qutilar',
+    en='Ivory Pavilion: 80 g and 30 g packs')),('08-ivory-pavilion-scene',dict(ru='Ivory Pavilion: Предгорья, весна',
+    uz='Ivory Pavilion: Togʻ etaklari, bahor',
+    en='Ivory Pavilion: The foothills, spring'))),
+ ('stop','Dusk Garden',dict(ru='Ховли, домашний двор',
+    uz='Hovli',
+    en='Hovli, the family courtyard'),
+   dict(ru='Тёмный молочный шоколад. Вечерний чай под виноградником, последняя остановка пути.',
+    uz='Toʻq sutli shokolad. Tok ostidagi kechki choy, yoʻlning soʻnggi bekati.',
+    en='Dark milk chocolate. Evening tea under the grapevine, the last stop of the journey.'),
+  ('09-dusk-garden',dict(ru='Dusk Garden: упаковки 80 и 30 г',
+    uz='Dusk Garden: 80 va 30 g qutilar',
+    en='Dusk Garden: 80 g and 30 g packs')),('09-dusk-garden-scene',dict(ru='Dusk Garden: Ховли, домашний двор',
+    uz='Dusk Garden: Hovli',
+    en='Dusk Garden: Hovli, the family courtyard'))),
+ ('text',dict(ru='Два формата',
+    uz='Ikki oʻlcham',
+    en='Two formats'),
+   dict(ru='Рамка логотипа, сцена, название и цвет у форматов общие. Пачка 30 г не уменьшена, а свёрстана заново, со своим кадром, полями и кеглями. Рисунок переходит через ребро на боковые стороны, и упаковка остаётся цельной с любого ракурса.',
+    uz='Logotip ramkasi, manzara, nom va rang ikkala oʻlchamda ham bir xil. 30 g quti shunchaki kichraytirilmagan, u oʻz kadri, hoshiyalari va shrift oʻlchamlari bilan qaytadan sahifalangan. Rasm qirradan yon tomonlarga oʻtadi, shuning uchun quti har tomondan yaxlit koʻrinadi.',
+    en='Both formats share the logo frame, scene, name and colour. The 30 g pack is not scaled down but laid out again, with its own crop, margins and type sizes. The drawing runs over the edge onto the sides, so the pack holds together from any angle.')),
+ ('full','10-formats',dict(ru='Lapis Night: четыре стороны пачки 80 г и лицо пачки 30 г',
+    uz='Lapis Night: 80 g qutining toʻrt tomoni va 30 g qutining old tomoni',
+    en='Lapis Night: four sides of the 80 g pack and the front of the 30 g pack')),
  ])}
 e=lambda t:html.escape(t).replace(' — ','\u00a0— ').replace(' × ','\u00a0×\u00a0')
 def img(root,d,n,alt,sizes,first=False):
@@ -132,9 +278,13 @@ def build():
         for b in p['body']:
             if b[0]=='text': out.append(f'<section class="txt"><h2>{e(b[1][l])}</h2><p>{e(b[2][l])}</p></section>'); continue
             if b[0]=='duo': out.append('<div class="duo">'+''.join(f'<section><h2>{e(h[l])}</h2><p>{e(t[l])}</p></section>' for h,t in b[1:])+'</div>'); continue
+            if b[0]=='stop':
+                (n1,a1),(n2,a2)=b[4:]
+                out.append('<section class="stop"><div class="sp">'+img(root,p['dir'],n1,a1[l],'(max-width:640px) 100vw, 62vw')+img(root,p['dir'],n2,a2[l],'(max-width:640px) 100vw, 38vw')+f'</div><h2>{e(b[1])}</h2><p><b>{e(b[2][l])}.</b> {e(b[3][l])}</p></section>'); continue
             if b[0]=='pair': out.append('<div class="pair">'+''.join(img(root,p['dir'],n,a[l],'(max-width:640px) 100vw, 50vw') for n,a in b[1:])+'</div>'); continue
             out.append(f'<div class="{b[0]}">'+img(root,p['dir'],b[1],b[2][l],'100vw' if b[0]=='full' else '(max-width:900px) 100vw, 900px',first)+'</div>'); first=False
-        o='business-cards' if slug=='badges' else 'badges'; op=P[o]
+        client=p.get('tag','TMC Institute')
+        more=''.join(f'<a class="tile" href="../{o}/">'+img(root,op['dir'],'thumbnail','','(max-width:760px) 100vw, 50vw')+f"<b>{e(op['t'][l])}</b></a>" for o,op in reversed(P.items()) if o!=slug)
         title=f"{p['t'][l]} — {u['name']}"
         alt=''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x)}">\n' for x in LP)
         langs=''.join(f'<a hreflang="{x}" href="{root}{LP[x]}{slug}/"'+(' aria-current="page"' if x==l else '')+f'>{x.upper()}</a>' for x in LP)
@@ -159,7 +309,7 @@ def build():
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}project.css?v=2">
+<link rel="stylesheet" href="{root}project.css?v=3">
 </head>
 <body>
 <header>
@@ -168,16 +318,16 @@ def build():
     <nav><a href="{home}#works">{u['works']}</a><a href="{home}#services">{u['svc']}</a><a href="{home}#about">{u['about']}</a><a href="{home}#contact">{u['ct']}</a></nav>
     <div class="langs" role="group" aria-label="Language">{langs}</div>
   </div>
-  <div class="tags"><a href="{home}#works">{u['tag']}</a><span>TMC Institute</span></div>
+  <div class="tags"><a href="{home}#works">{u['tag']}</a><span>{client}</span></div>
 </header>
 <main>
 <h1>{e(p['t'][l])}</h1>
 {chr(10).join(out)}
-<dl class="cred"><div><dt>{u['cl']}</dt><dd>TMC Institute</dd></div><div><dt>{u['ds']}</dt><dd>{u['me']}</dd></div><div><dt>{u['yr']}</dt><dd>2026</dd></div></dl>
+<dl class="cred"><div><dt>{u['cl'] if 'cl' not in p else p['cl'][l]}</dt><dd>{client if 'cl' not in p else 'Uzbekistan by Design'}</dd></div><div><dt>{u['ds']}</dt><dd>{u['me']}</dd></div><div><dt>{u['yr']}</dt><dd>2026</dd></div></dl>
 </main>
 <aside class="more">
   <div class="mh"><h2>{u['more']}</h2><a href="{home}#works">{u['all']}</a></div>
-  <a class="tile" href="../{o}/">{img(root,op['dir'],'thumbnail','','(max-width:760px) 100vw, 50vw')}<b>{e(op['t'][l])}</b></a>
+  <div class="tiles">{more}</div>
 </aside>
 <a class="go" href="{home}#contact">{u['order']}</a>
 <footer><span>© 2026 {u['name']}</span><span>{u['foot']}</span></footer>

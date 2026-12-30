@@ -289,6 +289,7 @@ svc:[['Graphic design',['Banners and outdoor ads','Posters','Flags and branded m
 };
 
 const W=[
+['d',{ru:'Упаковка шоколада IMAN',uz:'IMAN shokoladi qadogʻi',en:'IMAN chocolate packaging'},'iman-chocolate','iman'],
 ['d',{ru:'Визитки TMC Institute',uz:'TMC Institute tashrif qogʻozlari',en:'TMC Institute business cards'},'business-cards','cards'],
 ['d',{ru:'Бейджи TMC Institute',uz:'TMC Institute beyjlari',en:'TMC Institute badges'},'badges','badges'],
 ['d',{ru:'Наружный баннер',uz:'Tashqi banner',en:'Billboard banner'}],
@@ -322,7 +323,7 @@ const cname={d:'c1',m:'c2'};
 function renderWorks(){
   $('#grid').innerHTML=W.map(([c,t,url,dir],i)=>filt!=='all'&&filt!==c?'':url
     ?`<a class="tile real" href="${url}/"><img src="${LANGURL.ru}img/${dir}/thumbnail-1000.webp" srcset="${LANGURL.ru}img/${dir}/thumbnail-1000.webp 1000w, ${LANGURL.ru}img/${dir}/thumbnail-2000.webp 1616w" sizes="(max-width:640px) 100vw, 50vw" width="1616" height="1264" alt=""><h3>${t[lang]}</h3></a>`
-    :`<div class="tile">${cover(i-2,c)}<h3>${t[lang]}</h3></div>`).join('');
+    :`<div class="tile">${cover(i-3,c)}<h3>${t[lang]}</h3></div>`).join('');
 }
 function renderSvc(){
   $('#cols').innerHTML=T[lang].svc.map(([h,l])=>`<article><h3><i></i>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
