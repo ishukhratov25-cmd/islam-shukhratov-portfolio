@@ -7,6 +7,8 @@ Edit SITE below when the site moves to its own domain (also add a CNAME file).
 import json
 from pathlib import Path
 
+import projects
+
 SITE = "https://shukhratov.uz/"
 
 ROOT = Path(__file__).parent
@@ -74,8 +76,12 @@ def build():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
 
-    links = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE + o["dir"]}"/>' for c, o in LANGS.items())
-    urls = "\n".join(f"  <url><loc>{SITE + L['dir']}</loc>{links}</url>" for L in LANGS.values())
+    projects.build()
+
+    def entries(page):
+        links = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE + o["dir"] + page}"/>' for c, o in LANGS.items())
+        return [f"  <url><loc>{SITE + L['dir'] + page}</loc>{links}</url>" for L in LANGS.values()]
+    urls = "\n".join(u for page in ["", *(f"{slug}/" for slug in reversed(projects.P))] for u in entries(page))
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

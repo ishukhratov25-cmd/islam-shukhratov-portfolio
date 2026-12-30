@@ -79,15 +79,14 @@ h2{font-size:clamp(36px,5vw,64px);line-height:1.02;margin:0;font-weight:500;lett
 .filt button{border-radius:999px;background:none;border:0;color:var(--ink);height:40px;padding:0 18px;cursor:pointer;font-size:15px}
 .filt button[aria-pressed=true]{background:var(--blue);color:#fff}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:clamp(36px,4vw,56px) clamp(20px,2.5vw,32px)}
-.tile a{display:block;color:var(--ink)}
-.tile svg{display:block;width:100%;height:auto;aspect-ratio:4/3;transition:transform .5s}
-.tile .pic{overflow:hidden;background:var(--paper)}
-.tile a:hover svg{transform:scale(1.03)}
-.tile .cap{display:flex;justify-content:space-between;gap:12px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
-.tile h3{font-size:18px;font-weight:500;margin:0}
-.tile a:hover h3{color:var(--blue)}
-.tile span{color:var(--mute);font-size:14px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 10px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.tile{position:relative;display:block;overflow:hidden;border-radius:4px;background:var(--paper);color:var(--ink);aspect-ratio:1616/1264}
+.tile svg,.tile img{display:block;width:100%;height:100%;object-fit:cover}
+.tile h3{position:absolute;z-index:1;left:clamp(14px,1.4vw,22px);right:16px;bottom:clamp(12px,1.2vw,18px);margin:0;font-size:clamp(18px,1.6vw,24px);line-height:1.25;font-weight:600}
+.tile.real{color:#fff}
+.tile.real::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.tile.real:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .note{color:var(--mute);font-size:14px;margin-top:40px}
 .sp{transform-box:fill-box;transform-origin:center;animation:sp 40s linear infinite}
 .bob{transform-box:fill-box;transform-origin:center;animation:bob 6s ease-in-out infinite alternate}
@@ -189,8 +188,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
           <button data-f="m" aria-pressed="false" data-t="c2">Моушн</button>
         </div>
       </div>
-      <div class="grid" id="grid"></div>
-      <p class="note" data-t="note">Карточки — примеры; на их место встанут настоящие работы.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="wrap">
+      <p class="note" data-t="note">Карточки с фигурами — примеры; на их место встанут настоящие работы.</p>
     </div>
   </section>
 
@@ -252,7 +253,7 @@ const T={
 ru:{name:['Ислам','Шухратов'],full:'Ислам Шухратов',nWorks:'Работы',nSvc:'Услуги',nAbout:'Обо мне',nCt:'Контакты',order:'Заказать работу',see:'Смотреть работы',
 kWorks:'Избранное',kSvc:'Что я делаю',kAbout:'Коротко',kCt:'Новый проект',
 big:'Графический дизайн и моушн.',intro:'Баннеры, постеры, посты и ролики для соцсетей — в статике и в движении.',
-c1:'Дизайн',c2:'Моушн',fAll:'Все',note:'Карточки — примеры; на их место встанут настоящие работы.',
+c1:'Дизайн',c2:'Моушн',fAll:'Все',note:'Карточки с фигурами — примеры; на их место встанут настоящие работы.',
 a1:'Соединяю графический дизайн и движение: от идеи до готового постера или ролика.',a2:'Мой стиль — минимализм, точная типографика и узбекский орнамент, переосмысленный как геометрия.',
 f1:'направления в одних руках',f2:'языки работы',f3:'моушн без лишнего',mail:'Почта',hint:'Контакты появятся здесь после заполнения.',
 fName:'Имя',fHow:'Как с вами связаться',fTask:'Задача',send:'Отправить',outMsg:'Форма пока не подключена. Скопируйте текст заявки и отправьте его мне:',copy:'Скопировать',copied:'Скопировано',
@@ -264,7 +265,7 @@ svc:[['Графический дизайн',['Баннеры и наружная
 uz:{name:['Islam','Shukhratov'],full:'Islam Shukhratov',nWorks:'Ishlar',nSvc:'Xizmatlar',nAbout:'Men haqimda',nCt:'Aloqa',order:'Ish buyurtma qilish',see:'Ishlarni koʻrish',
 kWorks:'Tanlangan',kSvc:'Nima qilaman',kAbout:'Qisqacha',kCt:'Yangi loyiha',
 big:'Grafik dizayn va motion.',intro:'Ijtimoiy tarmoqlar uchun bannerlar, posterlar, postlar va roliklar — statik va harakatda.',
-c1:'Dizayn',c2:'Motion',fAll:'Hammasi',note:'Kartochkalar — namunalar; ularning oʻrniga haqiqiy ishlar qoʻyiladi.',
+c1:'Dizayn',c2:'Motion',fAll:'Hammasi',note:'Shaklli kartochkalar — namunalar; ularning oʻrniga haqiqiy ishlar qoʻyiladi.',
 a1:'Grafik dizayn va harakatni birlashtiraman: gʻoyadan tayyor poster yoki rolikkacha.',a2:'Mening uslubim — minimalizm, aniq tipografiya va geometriya sifatida qayta talqin qilingan oʻzbek naqshi.',
 f1:'yoʻnalish bir qoʻlda',f2:'ish tillari',f3:'ortiqchasiz motion',mail:'Pochta',hint:'Kontaktlar toʻldirilgandan soʻng shu yerda paydo boʻladi.',
 fName:'Ismingiz',fHow:'Siz bilan qanday bogʻlanish mumkin',fTask:'Vazifa',send:'Yuborish',outMsg:'Forma hali ulanmagan. Ariza matnini nusxalab, menga yuboring:',copy:'Nusxalash',copied:'Nusxalandi',
@@ -276,7 +277,7 @@ svc:[['Grafik dizayn',['Bannerlar va tashqi reklama','Posterlar va afishalar','B
 en:{name:['Islam','Shukhratov'],full:'Islam Shukhratov',nWorks:'Work',nSvc:'Services',nAbout:'About',nCt:'Contact',order:'Start a project',see:'See the work',
 kWorks:'Selected',kSvc:'What I do',kAbout:'In short',kCt:'New project',
 big:'Graphic design and motion.',intro:'Banners, posters, posts and social media videos — still and in motion.',
-c1:'Design',c2:'Motion',fAll:'All',note:'These cards are examples; real projects will take their place.',
+c1:'Design',c2:'Motion',fAll:'All',note:'Cards with shapes are examples; real projects will take their place.',
 a1:'I bring graphic design and motion together: from the idea to the finished poster or video.',a2:'My style is minimalism, precise typography and Uzbek ornament reimagined as geometry.',
 f1:'disciplines in one pair of hands',f2:'working languages',f3:'motion, nothing extra',mail:'Email',hint:'Contact details will appear here once added.',
 fName:'Name',fHow:'How to reach you',fTask:'Brief',send:'Send',outMsg:'The form is not connected yet. Copy your request and send it to me:',copy:'Copy',copied:'Copied',
@@ -288,6 +289,8 @@ svc:[['Graphic design',['Banners and outdoor ads','Posters','Flags and branded m
 };
 
 const W=[
+['d',{ru:'Визитки TMC Institute',uz:'TMC Institute tashrif qogʻozlari',en:'TMC Institute business cards'},'business-cards','cards'],
+['d',{ru:'Бейджи TMC Institute',uz:'TMC Institute beyjlari',en:'TMC Institute badges'},'badges','badges'],
 ['d',{ru:'Наружный баннер',uz:'Tashqi banner',en:'Billboard banner'}],
 ['m',{ru:'Серия шортс',uz:'Shorts seriyasi',en:'Shorts series'}],
 ['d',{ru:'Постер',uz:'Poster',en:'Poster'}],
@@ -310,14 +313,16 @@ function cover(i,cat){
   if(s===3){for(let y=0;y<3;y++)for(let x=0;x<5;x++){const cx=88+x*56+(y%2)*28,cy=92+y*58;a+=`<path d="M${cx} ${cy-26}l22 26-22 26-22-26z" fill="${x===2&&y===1?B:K}"/>`}a=`<g class="bob">${a}</g>`}
   if(s===4)a=`<path class="bob" d="M200 54C278 96 270 214 200 246C152 228 136 142 200 54Z" fill="${K}"/><circle cx="204" cy="184" r="22" fill="${B}"/>`;
   const play=cat==='m'?`<circle cx="360" cy="262" r="20" fill="${K}"/><path d="M354 252l16 10-16 10z" fill="#fff"/>`:'';
-  return `<svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="${P}"/>${a}${play}</svg>`;
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="${P}"/>${a}${play}</svg>`;
 }
 
 let lang='ru', filt='all';
 const LANGURL={"ru": "./", "uz": "uz/", "en": "en/"};
 const cname={d:'c1',m:'c2'};
 function renderWorks(){
-  $('#grid').innerHTML=W.map(([c,t],i)=>filt!=='all'&&filt!==c?'':`<div class="tile"><a href="#works"><div class="pic">${cover(i,c)}</div><div class="cap"><h3>${t[lang]}</h3><span>${T[lang][cname[c]]} · 2026</span></div></a></div>`).join('');
+  $('#grid').innerHTML=W.map(([c,t,url,dir],i)=>filt!=='all'&&filt!==c?'':url
+    ?`<a class="tile real" href="${url}/"><img src="${LANGURL.ru}img/${dir}/thumbnail-1000.webp" srcset="${LANGURL.ru}img/${dir}/thumbnail-1000.webp 1000w, ${LANGURL.ru}img/${dir}/thumbnail-2000.webp 1616w" sizes="(max-width:640px) 100vw, 50vw" width="1616" height="1264" alt=""><h3>${t[lang]}</h3></a>`
+    :`<div class="tile">${cover(i-2,c)}<h3>${t[lang]}</h3></div>`).join('');
 }
 function renderSvc(){
   $('#cols').innerHTML=T[lang].svc.map(([h,l])=>`<article><h3><i></i>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
