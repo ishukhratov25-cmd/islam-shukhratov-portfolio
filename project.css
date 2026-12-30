@@ -24,7 +24,12 @@ img{display:block;width:100%;height:auto}
 .full+.full,.pair+.pair,.full+.pair,.pair+.full{margin-top:var(--g)}
 .one{width:min(900px,100% - 2*var(--g));margin:0 auto}
 @media(max-width:640px){.pair{grid-template-columns:1fr}}
-.txt{font:400 clamp(22px,2.1vw,30px)/1.36 "Alegreya",Georgia,serif;text-align:center;text-wrap:pretty;max-width:27em;margin:0 auto;padding:clamp(48px,6.5vw,104px) 20px}
+.txt{max-width:46em;margin:0 auto;padding:clamp(56px,7vw,112px) 20px;text-align:center}
+.txt h2,.duo h2{font:400 clamp(30px,3.2vw,46px)/1.1 "Alegreya",Georgia,serif;margin:0 0 .5em}
+.txt p,.duo p{font-size:clamp(17px,1.35vw,20px);line-height:1.55;margin:0 auto;text-wrap:pretty}
+.txt p{max-width:36em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);max-width:1160px;margin:0 auto;padding:clamp(56px,7vw,112px) max(4vw,20px)}
+@media(max-width:760px){.duo{grid-template-columns:1fr}.txt{text-align:left}}
 .cred{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:clamp(56px,7vw,110px) max(2.4vw,20px) 44px;font-size:15px}
 .cred dt{color:var(--mute);font-size:14px}.cred dd{margin:2px 0 0;font-weight:500}
 .cred div:last-child{justify-self:end}
