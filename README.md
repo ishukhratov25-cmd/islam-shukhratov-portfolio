@@ -7,7 +7,7 @@
 - `src/index.html` — единственный исходник: вся вёрстка, стили, скрипт и тексты на трёх языках (объект `T`).
 - `build.py` — собирает из него публичные страницы: `index.html` (RU), `uz/index.html`, `en/index.html`,
   а также `sitemap.xml` и `robots.txt`. В каждой странице свои title, description, canonical, hreflang и Open Graph.
-- `projects.py` — страницы проектов (`badges/`, `business-cards/`, `iman-chocolate/`) на трёх языках: тексты и порядок картинок.
+- `projects.py` — страницы проектов (`badges/`, `business-cards/`, `iman-chocolate/`, `club-flags/`) на трёх языках: тексты и порядок картинок.
   Стили — `project.css`, картинки — `img/`, шрифт заголовков Alegreya (SIL OFL) — `fonts/`.
 - `og.png` — превью для ссылок в мессенджерах, `favicon.svg` — значок вкладки.
 
